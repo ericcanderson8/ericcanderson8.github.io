@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eric Anderson - Home</title>
+    
+    <style>
+        /* --- Global Styles --- */
+        :root {
+            --bg-color: #121212;
+            --primary-color: #1e1e1e;
+            --secondary-color: #2a2a2a;
+            --text-color: #e0e0e0;
+            --highlight-color: #3399ff;
+            --header-font: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            --body-font: 'Georgia', serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--body-font);
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h1, h2, h3 {
+            font-family: var(--header-font);
+            color: var(--highlight-color);
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 300;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 10px;
+        }
+        
+        h3 {
+            font-size: 1.2rem;
+            color: var(--text-color);
+            font-weight: bold;
+        }
+
+        p {
+            margin-bottom: 20px;
+        }
+
+        a {
+            color: var(--highlight-color);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 20px;
+        }
+
+        ul li {
+            position: relative;
+            margin-bottom: 10px;
+        }
+
+        ul li::before {
+            content: '»'; /* Cool bullet point */
+            position: absolute;
+            left: -20px;
+            color: var(--highlight-color);
+        }
+
+        /* --- Header & Navigation --- */
+        .header {
+            text-align: center;
+            padding: 40px 0;
+            border-bottom: 1px solid var(--secondary-color);
+        }
+
+        .header .subtitle {
+            font-size: 1.2rem;
+            color: var(--text-color);
+            font-family: var(--header-font);
+            font-weight: 300;
+        }
+
+        .navbar {
+            text-align: center;
+            padding: 15px 0;
+            background-color: var(--primary-color);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid var(--secondary-color);
+        }
+
+        .navbar a {
+            font-family: var(--header-font);
+            font-weight: 500;
+            margin: 0 20px;
+            font-size: 1.1rem;
+        }
+
+        /* --- Sections --- */
+        .section {
+            padding: 40px 20px;
+            margin-bottom: 20px;
+            background-color: var(--primary-color);
+            border: 1px solid var(--secondary-color);
+            border-radius: 8px;
+        }
+        
+        /* --- Call to Action (CTA) --- */
+        .cta {
+            background-color: var(--highlight-color);
+            color: var(--bg-color);
+            padding: 20px 25px;
+            border-radius: 8px;
+            text-align: center;
+            font-family: var(--header-font);
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+        
+        .cta p {
+            margin-bottom: 0;
+        }
+
+        /* --- Footer --- */
+        .footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+            font-size: 0.9rem;
+            color: #888;
+        }
+        
+        /* --- Responsive Design --- */
+        @media (max-width: 600px) {
+            .navbar {
+                position: static;
+            }
+            .navbar a {
+                display: block;
+                padding: 10px 0;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="header container">
+        <h1>Eric Anderson</h1>
+        <p class="subtitle">UC Santa Cruz CS Master's Student | Researcher | Endurance Runner</p>
+    </header>
+
+    <nav class="navbar">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#interests">Interests</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <section id="about" class="section">
+            <h2>About Me</h2>
+            <p>
+                Hello! I'm a Computer Science Master's student at UC Santa Cruz, passionate about solving complex problems. When I'm not deep in algorithms or code, you can find me on the trails as a competitive long and mid-distance runner. I'm also currently learning to play the piano.
+            </p>
+            <p>
+                I'm actively seeking a **Summer 2026 Software Engineering or Quantitative Internship** where I can apply my skills in a challenging, real-world environment.
+            </p>
+        </section>
+
+        <section id="research" class="section">
+            <h2>Research & Academics</h2>
+            <p>
+                I'm thrilled to be a part of the **Modeling Molecular Dynamics Lab** at UCSC, working with Professor Razvan Marinescu. My research focuses on leveraging machine learning to model protein potential energy, blending my interests in CS and biotechnology.
+            </p>
+            <p>
+                My coursework includes Analysis of Algorithms, Game Theory, and I'm always exploring new topics.
+            </p>
+        </section>
+
+        <section id="interests" class="section">
+            <h2>Technical Interests</h2>
+            <p>I have a broad set of interests and love exploring the connections between different fields of computer science. I'm particularly fascinated by:</p>
+            <ul>
+                <li>Machine Learning</li>
+                <li>Distributed Systems</li>
+                <li>Game Theory & Algorithms</li>
+                <li>Full-Stack Development (especially with Next.js)</li>
+                <li>Cryptography</li>
+            </ul>
+        </section>
+
+        <section id="contact" class="section">
+            <h2>Get in Touch</h2>
+            <p>
+                I'm always open to discussing new opportunities, research collaborations, or just chatting about running and tech.
+            </p>
+            <div class="cta">
+                <p>
+                    Looking for a Summer 2026 intern? Let's connect!
+                    <br>
+                    <a href="https://www.linkedin.com/" style="color: #121212;">LinkedIn</a> &bull; 
+                    <a href="https://github.com/ericcanderson8" style="color: #121212;">GitHub</a>
+                </p>
+            </div>
+        </section>
+
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 Eric Anderson</p>
+    </footer>
+
+</body>
+</html>
